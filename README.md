@@ -125,7 +125,7 @@ Details:
 - A range uses its lower number: "2–4 years" counts as 2.
 - "Advantage" items never reject a job.
 - **Warnings, not rejections:** security clearance and "fluent English" are shown on the message.
-- A remote job is never "strong" until the posting clearly includes Israel.
+- A remote job is never "strong" until the posting clearly includes your country.
 - The first time a company is read, strong matches among its older open jobs arrive grouped in one message
   instead of one each.
 - When a job page cannot be read, the job is judged by its title only and marked that way.
@@ -142,7 +142,7 @@ The agent can use several AI providers. Each one has its own free limit, so they
 |---|---|---|---|---|
 | 1 | NVIDIA | `qwen/qwen4-35b-a3b` | Free | Reads two postings at a time |
 | 2 | Groq | `qwen/qwen3.8-27b` | Free | Counts tokens: about 8,000 a minute and 200,000 a day, so long postings go to the others |
-| 3 | Google | `gemini-3.1-flash-lite` | Free | About 500 requests a day; the day resets around 10:00 Israel time |
+| 3 | Google | `gemini-3.1-flash-lite` | Free | About 500 requests a day; the day resets around 10:00 local time |
 | 4 | Cerebras | `gpt-oss-120b` | Free trial | About 5 requests a minute |
 | – | Mistral | – | – | Off: its free plan has no API access (code 2314) |
 | last | OpenRouter | `google/gemini-3.1-flash-lite` | **Paid** (about $0.0015 a job) | Used only when no free provider can read |
@@ -179,16 +179,16 @@ plus companies added by hand. Each company is read through its own public job fe
 | Careers page read by the AI | 43 | Rippling | 2 |
 | Ashby | 18 | Phenom | 2 |
 | Workday | 7 | Oracle | 2 |
-| JSON feeds (Elbit, IAI, Ness, Priority, Civil Service, HUJI Career) | 6 | Google XML feed, Workable, Recruitee, Amazon, Unity, Startup Jobs | 1 each |
+| JSON feeds (Ness, Priority, Civil Service, HUJI Career) | 6 | Google XML feed, Workable, Recruitee, Amazon, Unity, Startup Jobs | 1 each |
 | Lever | 5 | | |
 | Eightfold (NVIDIA, Microsoft, Applied Materials, Autodesk, HP) | 5 | | |
 
 **Other sources**
 
 - **An open directory** of about 12,900 Greenhouse, Lever and Ashby job boards. The agent visits 280 of
-  them every scan, so each board is seen about once a day. Only software jobs in Israel or remote, posted
+  them every scan, so each board is seen about once a day. Only software jobs in your country or remote, posted
   in the last 21 days.
-- **Himalayas**: remote jobs open to people in Israel.
+- **Himalayas**: remote jobs.
 - **Startup Jobs**, **HUJI Career** and the **Civil Service** job feed.
 
 **Companies that are not connected yet.** The agent tries them again by itself. A company moves to
